@@ -126,7 +126,7 @@ document.addEventListener("DOMContentLoaded", function () {
             document.querySelectorAll("[data-days]").forEach((row) => {
                 row.classList.toggle("is-today", row.dataset.days.split(",").includes(String(day)));
             });
-            todayHours.textContent = `Today, ${fmt(opens).replace(" pm", "")}–${fmt(closes[day])}`;
+            todayHours.textContent = `Today ${fmt(opens).replace(" pm", "")}–${fmt(closes[day])}`;
             statusEl.hidden = false;
             if (now >= opens && now < closes[day]) {
                 statusEl.textContent = "Open now";
