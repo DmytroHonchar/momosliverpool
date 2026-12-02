@@ -93,14 +93,13 @@
     inset: 0;
     z-index: -1;
     background: var(--paper-texture) 0 0 / 512px 512px var(--raw);
-    -webkit-mask:
-        conic-gradient(from 135deg at 50% 0, #000 90deg, #0000 0) top / calc(var(--tooth) * 2) var(--tooth) repeat-x,
+    /* The flat ends of the SVG tiles overlap the body to avoid hairline seams. */
+    --ticket-mask:
+        url("/content/lokta/ticket-edge-top.svg") top / calc(var(--tooth) * 2) calc(var(--tooth) + 1px) repeat-x,
         linear-gradient(#000 0 0) center / 100% calc(100% - var(--tooth) * 2) no-repeat,
-        conic-gradient(from -45deg at 50% 100%, #000 90deg, #0000 0) bottom / calc(var(--tooth) * 2) var(--tooth) repeat-x;
-    mask:
-        conic-gradient(from 135deg at 50% 0, #000 90deg, #0000 0) top / calc(var(--tooth) * 2) var(--tooth) repeat-x,
-        linear-gradient(#000 0 0) center / 100% calc(100% - var(--tooth) * 2) no-repeat,
-        conic-gradient(from -45deg at 50% 100%, #000 90deg, #0000 0) bottom / calc(var(--tooth) * 2) var(--tooth) repeat-x;
+        url("/content/lokta/ticket-edge-bottom.svg") bottom / calc(var(--tooth) * 2) calc(var(--tooth) + 1px) repeat-x;
+    -webkit-mask: var(--ticket-mask);
+    mask: var(--ticket-mask);
 }
 
 .ticket:hover {
