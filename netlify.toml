@@ -1,0 +1,30 @@
+# Netlify preview only. The live site runs on Render with server/server.js, which ignores this file.
+[build]
+  publish = "public"
+  command = "mkdir -p public/src && cp src/script.js public/src/script.js"
+
+# Same addresses as the Express routes in server/server.js
+[[redirects]]
+  from = "/"
+  to = "/home.html"
+  status = 200
+
+[[redirects]]
+  from = "/menu"
+  to = "/menu.html"
+  status = 200
+
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 200
+
+[[redirects]]
+  from = "/delivery"
+  to = "/delivery.html"
+  status = 200
