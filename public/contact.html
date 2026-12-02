@@ -3,131 +3,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
-     <!-- Preload Background Image for Overlay -->
-     <link rel="preload" href="/content/pexels-mikhail-nilov-8093598.jpg" as="image">
-
-     
-     <link rel="icon" href="/content/for_ico.ico" type="image/x-icon">
-     <link rel="shortcut icon" href="/content/for_ico.ico" type="image/x-icon">
-     <link rel="apple-touch-icon" sizes="180x180" href="/content/for_ico.ico">
-     <link rel="icon" type="image/png" sizes="16x16" href="/content/for_ico.ico">
-     <link rel="icon" type="image/png" sizes="32x32" href="/content/for_ico.ico">
-     <link rel="icon" type="image/png" sizes="48x48" href="/content/for_ico.ico">
-   
-
-
-    <link rel="stylesheet" href="contact.css">
+    <title>Contact | Momo's Liverpool</title>
+    <meta name="description" content="Call, email or visit Momo's, upstairs at 72 Lime St, Liverpool L1 1JN. Opening hours and a contact form.">
+    <meta name="theme-color" content="#b3241b">
+    <link rel="icon" href="/content/for_ico.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/content/for_ico.ico">
+    <link rel="preload" href="/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/home.css">
+    <link rel="stylesheet" href="/contact.css">
 </head>
 <body>
-   <!-- Header Section -->
-   <header>
-    <!-- Logo (Hidden on small screens) -->
-    <a href="/delivery" class="hidden-link">
-        <img class="momo-sticker" src="/content/momo_original.png" alt="Momo Dumpling" style="width: 45px;">
-    </a>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Navigation Links (Hidden on small screens) -->
-    <nav>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/menu">Menu</a>
-        <a href="/delivery">Delivery</a>
-        <a href="/contact">Contact</a>
-    </nav>
-
-    <!-- Social Media Icons -->
-    <div class="media">
-        <a href="https://www.facebook.com/momosliverpool/" target="_blank">
-            <img src="/content/facebook-app-symbol.png" alt="Facebook" width="20px">
-        </a>
-        <a href="https://www.instagram.com/momosliverpool/" target="_blank">
-            <img src="/content/instagram.png" alt="Instagram" width="20px">
-        </a>
+    <div class="nav-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" inert>
+        <button class="close-btn" type="button" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false">
+                <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+        </button>
+        <nav aria-label="Main">
+            <a href="/">Home</a>
+            <a href="/menu">Menu</a>
+            <a href="/#find">Find us</a>
+            <a href="/about">About</a>
+            <a href="/contact" aria-current="page">Contact</a>
+            <a href="/delivery">Order online</a>
+        </nav>
+        <p class="overlay-note">72 Lime St · upstairs</p>
     </div>
 
-    <!-- Menu Icon (Visible on small screens) -->
-    <div class="menu-icon"">
-        <img src="/content/more.png" alt="More" width="24px">
-    </div>
-</header>
-
-<!-- Navigation Overlay (Hidden by default) -->
-<div class="nav-overlay">
-    <span class="close-btn">×</span>
-    <nav>
-        <a href="/delivery" class="hidden-link">
-            <img class="momo-sticker" src="/content/for_mob.svg" alt="Momo Dumpling" style="width: 45px; margin-right: 15px;" >
+    <header class="masthead">
+        <a class="brand" href="/delivery" aria-label="Order from Momo's">
+            <img src="/content/for_mob.svg" alt="" width="42" height="40">
         </a>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/menu">Menu</a>
-        <a href="/delivery">Delivery</a>
-        <a href="/contact">Contact</a>
-    </nav>
-</div>
-
-<div class="contact-bg-wrapper">
-    <!-- Contact Container -->
-    <div class="contact-container">
-        <!-- Info Section -->
-        <div class="info">
-            <h2>Info</h2>
-            <div class="info-item">
-                <img src="/content/message.png" alt="Email Icon"> 
-                <p><a href="mailto:momosIvp@gmail.com">momosIvp@gmail.com</a></p>
-            </div>
-            <div class="info-item">
-                <img src="/content/phone.png" alt="Phone Icon"> 
-                <p><a href="tel:+447453955483">+44 7453 955 483</a></p>
-            </div>
-            <div class="info-item">
-                <img src="/content/map.png" alt="Address Icon"> 
-                <p><a href="https://www.google.com/maps/search/?api=1&query=72+Lime+St,+Liverpool+L1+1JN" target="_blank">72 Lime St, Liverpool L1 1JN</a></p>
-            </div>
-            <div class="info-item">
-                <img src="/content/clock.png" alt="Hours Icon" id="clock">
-                <div class="hours">
-                    <p>Sunday: 1–9 pm</p>
-                    <p>Monday: 1–9:30 pm</p>
-                    <p>Tuesday – Saturday: 1–10 pm</p>
-                </div>
-            </div>
+        <nav class="links" aria-label="Main">
+            <a href="/">Home</a>
+            <a href="/menu">Menu</a>
+            <a href="/#find">Find us</a>
+            <a href="/about">About</a>
+            <a href="/contact" aria-current="page">Contact</a>
+            <a class="stamp stamp--turmeric stamp--sm" href="/delivery">Order online</a>
+        </nav>
+        <div class="social">
+            <a href="https://www.facebook.com/momosliverpool/" target="_blank" rel="noopener" aria-label="Momo's on Facebook">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                    <path d="M14 8.5V7c0-.8.5-1 1-1h2V2.5h-2.8C11.2 2.5 10 4.4 10 6.8v1.7H7.5V12H10v9.5h4V12h2.8l.5-3.5z"/>
+                </svg>
+            </a>
+            <a href="https://www.instagram.com/momosliverpool/" target="_blank" rel="noopener" aria-label="Momo's on Instagram">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false" class="ig">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4.2"/>
+                    <circle cx="17.3" cy="6.7" r="1.1" class="dot"/>
+                </svg>
+            </a>
         </div>
+        <button class="menu-icon" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                <path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+        </button>
+    </header>
 
-        <!-- Contact Form -->
-        <div class="contact">
-            <h1>Contact Us</h1>
-            <p>Feel free to contact us any time! We will get back to you as soon as we can.</p>
-            <form action="/contact" method="post">
-                <label for="name">Name</label>
-                  <input type="text" id="name" name="name" required>
-
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
-
-                <label for="message">Message</label>
-                <textarea id="message" name="message" required></textarea>
-
-                <!-- Honeypot field (hidden from users) -->
-                <div style="display: none;">
-                    <label for="phone">Phone</label>
-                    <input type="text" id="phone" name="phone">
+    <main id="main" tabindex="-1">
+        <!-- 1. Reach us (chilli): title, the facts as type, and the picture side of the postcard -->
+        <section class="sheet sheet--chilli contact-reach" aria-labelledby="contact-title">
+            <div class="contact-width contact-reach-grid">
+                <div class="contact-intro">
+                    <h1 id="contact-title">Contact us</h1>
+                    <p class="contact-lead">Contact us any time. We will get back to you as soon as we can.</p>
                 </div>
 
+                <figure class="photo-card" data-reveal>
+                    <img srcset="/content/lokta/mountain-flags-sm.webp 800w, /content/lokta/mountain-flags.webp 1400w" sizes="(max-width: 700px) 88vw, 480px" src="/content/lokta/mountain-flags.webp" alt="A snow peak in Nepal above strings of prayer flags" width="1400" height="1050" fetchpriority="high">
+                </figure>
 
-                <button type="submit">Send</button>
-                <p id="message-status" class="hidden"></p>
-            </form>
+                <div class="contact-grid">
+                    <a class="contact-cell contact-cell--link" href="tel:+447453955483">
+                        <span class="contact-label">
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.4 4.2-2 1.4a11 11 0 0 0 6.3 6.3l1.4-2 4.2 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg>
+                            Call
+                        </span>
+                        <span class="contact-value">07453 955 483</span>
+                    </a>
+                    <a class="contact-cell contact-cell--link" href="mailto:momosIvp@gmail.com">
+                        <span class="contact-label">
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
+                            Email
+                        </span>
+                        <span class="contact-value contact-value--email">momosIvp@gmail.com</span>
+                    </a>
+                    <a class="contact-cell contact-cell--link" href="https://www.google.com/maps/search/?api=1&amp;query=Momo%27s+Restaurant%2C+Liverpool" target="_blank" rel="noopener">
+                        <span class="contact-label">
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21.5s-6.5-6.2-6.5-11.3a6.5 6.5 0 0 1 13 0c0 5.1-6.5 11.3-6.5 11.3z"/><circle cx="12" cy="10" r="2.4"/></svg>
+                            Visit
+                        </span>
+                        <span class="contact-value">72 Lime St, Liverpool L1&nbsp;1JN</span>
+                        <span class="contact-detail">First floor, through Liverpool Brewing Co</span>
+                    </a>
+                    <div class="contact-cell">
+                        <h2 class="contact-label">
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+                            Opening hours
+                        </h2>
+                        <dl class="contact-hours">
+                            <div><dt>Monday</dt><dd>1–9:30 pm</dd></div>
+                            <div><dt>Tuesday – Saturday</dt><dd>1–10 pm</dd></div>
+                            <div><dt>Sunday</dt><dd>1–9 pm</dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Write to us (indigo): the form is a postcard -->
+        <section class="sheet sheet--indigo contact-write" aria-labelledby="form-title">
+            <div class="contact-write-block">
+                <div class="contact-write-head">
+                    <h2 id="form-title">Write to us</h2>
+                    <p class="contact-write-note">Questions or feedback? Send us a postcard. All fields are required.</p>
+                </div>
+
+                <form class="contact-form postcard" action="/contact" method="post" novalidate data-reveal>
+                    <div class="postcard-stamps" aria-hidden="true">
+                        <svg class="postmark" viewBox="0 0 200 120" width="200" height="120" focusable="false">
+                            <path class="postmark-waves" d="M4 38c12-7 24 7 36 0s24 7 36 0M4 54c12-7 24 7 36 0s24 7 36 0M4 70c12-7 24 7 36 0s24 7 36 0M4 86c12-7 24 7 36 0s24 7 36 0"/>
+                            <g transform="translate(140 62)">
+                                <circle r="50"/>
+                                <circle r="40"/>
+                                <path id="pm-arc" d="M-42.5 0a42.5 42.5 0 1 1 85 0a42.5 42.5 0 1 1 -85 0" fill="none" stroke="none"/>
+                                <text class="postmark-ring"><textPath href="#pm-arc" textLength="262" lengthAdjust="spacing">LIVERPOOL · 72 LIME ST · L1 1JN ·</textPath></text>
+                                <text class="postmark-mid" y="5.5" text-anchor="middle">MOMO'S</text>
+                            </g>
+                        </svg>
+                        <span class="post-stamp">
+                            <img src="/content/lokta/stamp-stupa.webp" alt="" width="300" height="360" loading="lazy" decoding="async">
+                        </span>
+                    </div>
+
+                    <p class="postcard-to">To: Momo's<br>72 Lime St<br>Liverpool L1&nbsp;1JN</p>
+
+                    <div class="field postcard-name">
+                        <label for="name">From (your name)</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field postcard-email">
+                        <label for="email">Your email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" required>
+                    </div>
+
+                    <div class="field postcard-message">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="8" required></textarea>
+                    </div>
+
+                    <!-- Honeypot: hidden from people, filled by bots -->
+                    <div class="field-trap" aria-hidden="true">
+                        <label for="phone">Phone</label>
+                        <input type="text" id="phone" name="phone" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="stamp stamp--turmeric" type="submit">Send message</button>
+                        <p id="message-status" class="form-status" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="sheet sheet--ink site-footer">
+        <img class="footer-mark" src="/content/lokta/wordmark.svg" alt="Momo's" width="220" height="66">
+        <div class="footer-cols">
+            <div>
+                <h3>Visit</h3>
+                <p>72 Lime St, Liverpool L1 1JN<br>First floor, through Liverpool Brewing Co</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Mon 1–9:30 pm<br>Tue–Sat 1–10 pm<br>Sun 1–9 pm</p>
+            </div>
+            <div>
+                <h3>Pages</h3>
+                <p class="footer-links"><a href="/">Home</a> <a href="/menu">Menu</a> <a href="/#find">Find us</a> <a href="/about">About</a> <a href="/contact" aria-current="page">Contact</a> <a href="/delivery">Order online</a></p>
+            </div>
+            <div>
+                <h3>Follow</h3>
+                <p class="footer-links"><a href="https://www.instagram.com/momosliverpool/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/momosliverpool/" target="_blank" rel="noopener">Facebook</a></p>
+            </div>
         </div>
-    </div>
-
-</div>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; Momo's Restaurant, Liverpool | All rights reserved.</p>
+        <p class="footer-small">&copy; Momo's Restaurant, Liverpool. All rights reserved.</p>
     </footer>
+
     <script src="/src/script.js"></script>
 </body>
 </html>

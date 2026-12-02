@@ -3,165 +3,190 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu</title>
-
-     <!-- Preload Background Image for Overlay -->
-     <link rel="preload" href="/content/pexels-mikhail-nilov-8093598.jpg" as="image">
-
-
-     <link rel="icon" href="/content/for_ico.ico" type="image/x-icon">
-   <link rel="shortcut icon" href="/content/for_ico.ico" type="image/x-icon">
-   <link rel="apple-touch-icon" sizes="180x180" href="/content/for_ico.ico">
-   <link rel="icon" type="image/png" sizes="16x16" href="/content/for_ico.ico">
-   <link rel="icon" type="image/png" sizes="32x32" href="/content/for_ico.ico">
-   <link rel="icon" type="image/png" sizes="48x48" href="/content/for_ico.ico">
-
-    <link rel="stylesheet" href="menu.css">
+    <title>Menu | Momo's Liverpool</title>
+    <meta name="description" content="Browse the menu at Momo's Liverpool, from traditional Nepalese momos and street food to Nepali chiya.">
+    <meta name="theme-color" content="#b3241b">
+    <link rel="icon" href="/content/for_ico.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/content/for_ico.ico">
+    <link rel="preload" href="/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/home.css">
+    <link rel="stylesheet" href="/menu.css">
 </head>
 <body>
-     <!-- Header Section -->
-     <header>
-        <!-- Logo (Hidden on small screens) -->
-        <a href="/delivery" class="hidden-link">
-            <img class="momo-sticker" src="/content/momo_original.png" alt="Momo Dumpling" style="width: 45px;">
-        </a>
+    <a class="skip" href="#main">Skip to content</a>
 
-        <!-- Navigation Links (Hidden on small screens) -->
-        <nav>
+    <div class="nav-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" inert>
+        <button class="close-btn" type="button" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false">
+                <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+        </button>
+        <nav aria-label="Main">
             <a href="/">Home</a>
+            <a href="/menu" aria-current="page">Menu</a>
+            <a href="/#find">Find us</a>
             <a href="/about">About</a>
-            <a href="/menu">Menu</a>
-            <a href="/delivery">Delivery</a>
             <a href="/contact">Contact</a>
+            <a href="/delivery">Order online</a>
         </nav>
+        <p class="overlay-note">72 Lime St · upstairs</p>
+    </div>
 
-        <!-- Social Media Icons -->
-        <div class="media">
-            <a href="https://www.facebook.com/momosliverpool/" target="_blank">
-                <img src="/content/facebook-app-symbol.png" alt="Facebook" width="20px">
+    <header class="masthead">
+        <a class="brand" href="/delivery" aria-label="Order from Momo's">
+            <img src="/content/for_mob.svg" alt="" width="42" height="40">
+        </a>
+        <nav class="links" aria-label="Main">
+            <a href="/">Home</a>
+            <a href="/menu" aria-current="page">Menu</a>
+            <a href="/#find">Find us</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a class="stamp stamp--turmeric stamp--sm" href="/delivery">Order online</a>
+        </nav>
+        <div class="social">
+            <a href="https://www.facebook.com/momosliverpool/" target="_blank" rel="noopener" aria-label="Momo's on Facebook">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                    <path d="M14 8.5V7c0-.8.5-1 1-1h2V2.5h-2.8C11.2 2.5 10 4.4 10 6.8v1.7H7.5V12H10v9.5h4V12h2.8l.5-3.5z"/>
+                </svg>
             </a>
-            <a href="https://www.instagram.com/momosliverpool/" target="_blank">
-                <img src="/content/instagram.png" alt="Instagram" width="20px">
+            <a href="https://www.instagram.com/momosliverpool/" target="_blank" rel="noopener" aria-label="Momo's on Instagram">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false" class="ig">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4.2"/>
+                    <circle cx="17.3" cy="6.7" r="1.1" class="dot"/>
+                </svg>
             </a>
         </div>
-
-        <!-- Menu Icon (Visible on small screens) -->
-        <div class="menu-icon"">
-            <img src="/content/more.png" alt="More" width="24px">
-        </div>
+        <button class="menu-icon" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                <path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+        </button>
     </header>
 
-    <!-- Navigation Overlay (Hidden by default) -->
-    <div class="nav-overlay">
-        <span class="close-btn">×</span>
-        <nav>
-            <a href="/delivery" class="hidden-link">
-                <img class="momo-sticker" src="/content/for_mob.svg" alt="Momo Dumpling" style="width: 45px; margin-right: 15px;" >
-            </a>
-            <a href="/">Home</a>
-            <a href="/about">About</a>
-            <a href="/menu">Menu</a>
-            <a href="/delivery">Delivery</a>
-            <a href="/contact">Contact</a>
-        </nav>
-    </div>
+    <main id="main" tabindex="-1">
+        <section class="sheet sheet--chilli menu-intro" aria-labelledby="menu-title">
+            <div class="menu-width menu-intro-grid">
+                <div>
+                    <h1 id="menu-title">Menu</h1>
+                    <p>Nepali momos, street snacks and chiya.</p>
+                </div>
+                <nav class="menu-index" aria-label="Menu categories">
+                    <a href="#momos">Momos</a>
+                    <a href="#chef-specials">Chef Specials</a>
+                    <a href="#street-spice">Nepalese Street Spice</a>
+                    <a href="#tea">Nepalese Tea</a>
+                </nav>
+            </div>
+        </section>
 
-    <h1>Menu</h1>
+        <section class="sheet sheet--raw menu-category" id="momos" aria-labelledby="momos-title" tabindex="-1">
+            <div class="menu-width menu-category-grid">
+                <div class="menu-category-copy">
+                    <h2 id="momos-title">Momos</h2>
+                    <ul class="menu-prices" role="list">
+                        <li role="listitem"><span>Chicken Momos</span><b>£5.00</b></li>
+                        <li role="listitem"><span>Mix Veg Momos</span><b>£5.00</b></li>
+                        <li role="listitem"><span>Kothe Momos</span><b>£6.00</b></li>
+                        <li role="listitem"><span>Chilli Momos</span><b>£6.00</b></li>
+                        <li role="listitem"><span>Jhol Momos</span><b>£6.00</b></li>
+                        <li role="listitem"><span>Fried Momos</span><b>£6.00</b></li>
+                        <li role="listitem"><span>Momo Hot Special</span><b>£6.00</b></li>
+                        <li role="listitem"><span>Momo Sadheko</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Piro Tareko Momos</span><b>£7.00</b></li>
+                        <li role="listitem"><span>Vegan Momos</span><b>£5.00</b></li>
+                    </ul>
+                </div>
+                <figure class="menu-photo">
+                    <img class="torn-photo" src="/content/lokta/dish-jhol.webp" alt="Momos in jhol broth" width="800" height="960" fetchpriority="high">
+                </figure>
+            </div>
+        </section>
 
-<section class="menu-section">
+        <section class="sheet sheet--indigo menu-category" id="chef-specials" aria-labelledby="chef-specials-title" tabindex="-1">
+            <div class="menu-width menu-category-grid">
+                <div class="menu-category-copy">
+                    <h2 id="chef-specials-title">Chef Specials</h2>
+                    <ul class="menu-prices" role="list">
+                        <li role="listitem"><span>Rice / Chips and Curry</span><b>£8.99</b></li>
+                        <li role="listitem"><span>Pani Puri</span><b>£7.50</b></li>
+                        <li role="listitem"><span>Momos Platter</span><b>£10.50</b></li>
+                    </ul>
+                </div>
+                <figure class="menu-photo">
+                    <img class="torn-photo" src="/content/lokta/dish-panipuri.webp" alt="Crisp pani puri shells with fillings and spiced water" width="800" height="960" loading="lazy" decoding="async">
+                </figure>
+            </div>
+        </section>
 
-    <!-- MOMOS -->
-    <div class="menu-category">
-        <div class="text">
-            <h2>Momos</h2>
-            <ul>
-                <li>Chicken Momos<span>£5.00</span></li>
-                <li>Mix Veg Momos<span>£5.00</span></li>
-                <li>Kothe Momos<span>£6.00</span></li>
-                <li>Chilli Momos<span>£6.00</span></li>
-                <li>Jhol Momos<span>£6.00</span></li>
-                <li>Fried Momos<span>£6.00</span></li>
-                <li>Momo Hot Special<span>£6.00</span></li>
-                <li>Momo Sadheko<span>£6.50</span></li>
-                <li>Piro Tareko Momos<span>£7.00</span></li>
-                <li>Vegan Momos<span>£5.00</span></li>
-            </ul>
+        <section class="sheet sheet--raw menu-category" id="street-spice" aria-labelledby="street-spice-title" tabindex="-1">
+            <div class="menu-width menu-category-grid">
+                <div class="menu-category-copy">
+                    <h2 id="street-spice-title">Nepalese Street Spice</h2>
+                    <ul class="menu-prices" role="list">
+                        <li role="listitem"><span>Samosa</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Samosa Chaat</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Papdi Chaat</span><b>£6.00</b></li>
+                        <li role="listitem"><span>Chatpate</span><b>£6.00</b></li>
+                        <li role="listitem"><span>Chicken Sadheko</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Peanuts Sadheko</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Sausage Sadheko</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Chicken Chilli</span><b>£6.99</b></li>
+                        <li role="listitem"><span>Chilli Sausage</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Tarkari Gedi</span><b>£6.50</b></li>
+                        <li role="listitem"><span>Chilli Chips</span><b>£3.99</b></li>
+                        <li role="listitem"><span>Cheesy Chilli Chips</span><b>£4.50</b></li>
+                        <li role="listitem"><span>Chips</span><b>£2.99</b></li>
+                    </ul>
+                </div>
+                <figure class="menu-photo">
+                    <img class="torn-photo" src="/content/4.jpg" alt="Nepalese street food at Momo’s" width="2048" height="1152" loading="lazy" decoding="async">
+                </figure>
+            </div>
+        </section>
+
+        <section class="sheet sheet--chilli menu-category" id="tea" aria-labelledby="tea-title" tabindex="-1">
+            <div class="menu-width menu-category-grid">
+                <div class="menu-category-copy">
+                    <h2 id="tea-title">Nepalese Tea</h2>
+                    <ul class="menu-prices" role="list">
+                        <li role="listitem"><span>Nepali Chiya</span><b>£3.00</b></li>
+                        <li role="listitem"><span>Black Chiya</span><b>£2.50</b></li>
+                        <li role="listitem"><span>Lemon Chiya</span><b>£2.50</b></li>
+                    </ul>
+                    <a class="stamp stamp--turmeric menu-order" href="/delivery">Order online</a>
+                </div>
+                <figure class="menu-photo">
+                    <img class="torn-photo" src="/content/lokta/dish-chiya.webp" alt="Nepali chiya in a glass" width="800" height="960" loading="lazy" decoding="async">
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="sheet sheet--ink site-footer">
+        <img class="footer-mark" src="/content/lokta/wordmark.svg" alt="Momo's" width="220" height="66">
+        <div class="footer-cols">
+            <div>
+                <h3>Visit</h3>
+                <p>72 Lime St, Liverpool L1 1JN<br>First floor, through Liverpool Brewing Co</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Mon 1–9:30 pm<br>Tue–Sat 1–10 pm<br>Sun 1–9 pm</p>
+            </div>
+            <div>
+                <h3>Pages</h3>
+                <p class="footer-links"><a href="/">Home</a> <a href="/menu" aria-current="page">Menu</a> <a href="/#find">Find us</a> <a href="/about">About</a> <a href="/contact">Contact</a> <a href="/delivery">Order online</a></p>
+            </div>
+            <div>
+                <h3>Follow</h3>
+                <p class="footer-links"><a href="https://www.instagram.com/momosliverpool/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/momosliverpool/" target="_blank" rel="noopener">Facebook</a></p>
+            </div>
         </div>
-        <div class="image">
-            <img src="/content/momo1.jpg" alt="Momos">
-        </div>
-    </div>
-
-    <hr class="hr-line">
-
-    <!-- CHEF SPECIALS -->
-    <div class="menu-category reverse">
-        <div class="text">
-            <h2>Chef Specials</h2>
-            <ul>
-                <li>Rice / Chips and Curry<span>£8.99</span></li>
-                <li>Pani Puri<span>£7.50</span></li>
-                <li>Momos Platter<span>£10.50</span></li>
-            </ul>
-        </div>
-        <div class="image">
-            <img src="/content/momolots.jpg" alt="Chef Specials">
-        </div>
-    </div>
-
-    <hr class="hr-line">
-
-    <!-- NEPALESE STREET SPICE -->
-    <div class="menu-category">
-        <div class="text">
-            <h2>Nepalese Street Spice</h2>
-            <ul>
-                <li>Samosa<span>£6.50</span></li>
-                <li>Samosa Chaat<span>£6.50</span></li>
-                <li>Papdi Chaat<span>£6.00</span></li>
-                <li>Chatpate<span>£6.00</span></li>
-                <li>Chicken Sadheko<span>£6.50</span></li>
-                <li>Peanuts Sadheko<span>£6.50</span></li>
-                <li>Sausage Sadheko<span>£6.50</span></li>
-                <li>Chicken Chilli<span>£6.99</span></li>
-                <li>Chilli Sausage<span>£6.50</span></li>
-                <li>Tarkari Gedi<span>£6.50</span></li>
-                <li>Chilli Chips<span>£3.99</span></li>
-                <li>Cheesy Chilli Chips<span>£4.50</span></li>
-                <li>Chips<span>£2.99</span></li>
-            </ul>
-        </div>
-        <div class="image">
-            <img src="/content/4.jpg" alt="Street Food">
-        </div>
-    </div>
-
-    <hr class="hr-line">
-
-    <!-- NEPALESE TEA -->
-    <div class="menu-category reverse">
-        <div class="text">
-            <h2>Nepalese Tea</h2>
-            <ul>
-                <li>Nepali Chiya<span>£3.00</span></li>
-                <li>Black Chiya<span>£2.50</span></li>
-                <li>Lemon Chiya<span>£2.50</span></li>
-            </ul>
-        </div>
-        <div class="image">
-            <img src="/content/chiya-glass.webp" alt="Tea">
-        </div>
-    </div>
-
-</section>
-
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; Momo's Restaurant, Liverpool | All rights reserved.</p>
+        <p class="footer-small">&copy; Momo's Restaurant, Liverpool. All rights reserved.</p>
     </footer>
 
-    <!-- External JavaScript File -->
-<script src="/src/script.js"></script>
+    <script src="/src/script.js"></script>
 </body>
 </html>

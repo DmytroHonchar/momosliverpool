@@ -35,3 +35,12 @@ build/
 
 # Other system files
 Thumbs.db
+
+# Design and agent notes (not part of the website)
+DESIGN.md
+PRODUCT.md
+HANDOVER.md
+.impeccable/
+prototypes/
+.claude/
+public/content/lokta/*.json

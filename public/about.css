@@ -1,676 +1,410 @@
-/* Global Styles */
-body, html {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    overflow-x: hidden; 
+/* About extends the shared lokta sheets, masthead, stamps and footer in home.css. */
+.masthead {
+    margin-inline: 0;
 }
 
-/* Header Styles */
-header {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 10px;
-    width: 100%; 
-    box-sizing: border-box;
-    border-radius: 6px;
-    text-align: center;
-    align-items: center;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-h1 {
-    display: flex;
-    justify-content: center;
-    text-align: center;
-    font-family: 'Qilkabold';
-    font-size: 50px;
-    margin: 20px auto 0px; 
-    align-items: center;
-}
-
-/* Navigation Styles */
-nav a {
-    font-family: 'Queensides';
-    font-weight: bold;
-    text-decoration: none;
-    font-size: 20px;
-    padding: 10px;
-    margin: 10px 25px;
-    color: black;
-    display: inline-block;
-    transition: transform 0.5s ease, color 0.5s ease;
-    transform-origin: center bottom;
-}
-
-nav a:hover {
-    color: #ffb766;
-    transform: scale(1.1);
-}
-
-/* Logo Styles */
-.momo-sticker {
-    margin-left: 20px;
-    transition: transform 0.5s ease;
-}
-
-.momo-sticker:hover {
-    transform: scale(1.1);
-}
-
-/* Social Media Icons */
-.media {
-    margin-left: 40px;
-    display: flex;
-    align-items: center;
-}
-
-.media a {
-    text-decoration: none;
-    margin: 5px;
-    transition: transform 0.5s ease;
-}
-
-.media a img {
-    transition: transform 0.5s ease;
-}
-
-.media a:hover img {
-    transform: scale(1.1);
-}
-
-/* Content Styles */
-.content-row {
-    font-family: 'RobotoCondensed';
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    text-align: start;
-    padding: 30px;
-    padding-top: 0px;
-}
-
-.hr-line {
-    border: 0;
-    height: 1px;
-    background: linear-gradient(to right, transparent, #ffb766, transparent);
-    margin: 2px 15px;
-  }
-  
-
-.text-content {
-    width: 35%;
-    text-align: left;
-    margin-top: 40px;
-    margin-left: 40px;
-   
-}
-
-.text-content.right{
-    margin-left: 0px;
-}
-
-.text-content a, .text-content-center a {
-    display: inline-block;
-    color: #f43a09;
-    background-color: #ffb766;
-    text-decoration: none;
-    padding: 15px 30px;
-    border-radius: 5px;
-    font-size: 18px;
-    border: solid 1px rgb(2, 2, 2);
-    font-family: 'RobotoCondensed', sans-serif;
-    transition: transform 0.3s ease, background-color 0.3s ease;
-}
-
-.text-content a:hover, .text-content-center a:hover {
-    transform: scale(1.1);
-    background-color: #f43a09;
-    color: #fff;
-}
-
-.text-content h2{
-    font-family: 'Qilkabold';
-}
-
-.text-content p {
-    font-size: 18px;
-    line-height: 1.6;
-    color: #312c2c;
-    margin-bottom: 30px;
-}
-
-.image-content img {
-    width: 80%;
-    height: 80%;
-    max-width: 400px;
-    margin: 40px;
-    border-radius: 20px;
-    border: solid 1px #ffb766;
-    transition: transform 0.3s ease;
-}
-
-.image-content img:hover{
-    transform: scale(1.05);
-}
-
-/* Centered Content */
-.content-center {
-    display: flex;
-    flex-direction: column;
-}
-
-.text-content-center {
-    font-family: 'RobotoCondensed';
-    text-align: center;
-    font-size: 20px;
-    margin: 20px 200px;
-}
-
-.text-content-center h2{
-    font-family: 'Qilkabold';
-}
-.text-content-center p{
-    color: #312c2c;
-}
-
-/* Image Row Styles */
-.image-row {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    margin: 20px;
-}
-
-/* Image Container with Hover Text */
-.image-container {
-    position: relative;
-    overflow: hidden;
-    border-radius: 10px;
-    border: solid 1px #ffb766;
-    transition: transform 0.3s ease;
-}
-
-.image-container img {
-    width: 250px;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 10px;
-    display: block;
-}
-
-.image-container:hover {
-    transform: scale(1.05);
-}
-
-.image-text {
-    position: absolute;
-    bottom: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    color: white;
-    background-color: rgba(0, 0, 0, 0.6);
-    padding: 5px 10px;
-    border-radius: 4px;
-    font-family: 'RobotoCondensed';
-    font-size: 16px;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-}
-
-.image-container:hover .image-text {
-    opacity: 1;
-}
-
-/* Footer Styles */
-footer {
-    background-color: #333;
-    color: white;
-    text-align: center;
-    padding: 20px 0;
-    font-family: 'RobotoCondensed';
-    font-size: 16px;
-    border-top: 4px solid #ffb766;
-}
-
-footer p {
-    margin: 5px 0;
-}
-
-/* Font Face Declarations */
-@font-face {
-    font-family: 'Qilkabold';
-    src: url('/font-family/Qilkabold-DO6BR.otf') format('opentype');
-}
-
-@font-face {
-    font-family: 'Queensides';
-    src: url('/font-family/Queensides Regular.ttf') format('truetype');
-}
-
-@font-face {
-    font-family: 'Palaise';
-    src: url('/font-family/PalaiseblurRegularDemo-rvdB9.otf') format('opentype');
-}
-
-@font-face {
-    font-family: 'RobotoCondensed';
-    src: url('/font-family/RobotoCondensed-VariableFont_wght.ttf') format('truetype');
-}
-
-/* Menu Icon Styles */
-.menu-icon {
-    display: none;
-}
-
-/* Slide-in and Slide-out Animations for nav-overlay */
-@keyframes slideIn {
-    from {
-        transform: translateX(100%);
-    }
-    to {
-        transform: translateX(0);
-    }
-}
-
-@keyframes slideOut {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(100%);
-    }
-}
-
-/* Navigation Overlay Styles */
 .nav-overlay {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
+    overflow-y: auto;
+    justify-content: safe center;
+}
+
+.about-width {
     width: 100%;
-    height: 100%;
-    z-index: 1000;
-    align-items: center;
-    justify-content: center;
-    overflow-y: hidden;
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
-                url('/content/pexels-mikhail-nilov-8093598.jpg');
-    background-size: cover;
-    background-position: center
+    max-width: 1140px;
+    margin-inline: auto;
 }
 
-/* Active Overlay: Slide-in Animation */
-.nav-overlay.active {
-    display: flex;
-    animation: slideIn 0.5s forwards;
+/* Story blocks. The first block (chilli) carries the page title. */
+.about-intro h1,
+.about-block h2 {
+    font-weight: 900;
+    font-stretch: 125%;
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
 }
 
-/* Inactive Overlay: Slide-out Animation */
-.nav-overlay.inactive {
-    animation: slideOut 0.5s forwards;
-    display: flex;
+.about-intro h1 {
+    margin-bottom: var(--s2);
+    font-size: clamp(50px, 6vw, 80px);
 }
 
-.nav-overlay nav {
-    text-align: center;
+.about-copy .about-lead {
+    margin-bottom: var(--s3);
+    font-size: clamp(19px, 1.8vw, 24px);
+    font-weight: 700;
+    line-height: 1.3;
 }
 
-.nav-overlay nav a {
-    display: block;
-    color: white;
-    font-size: 24px;
-    text-decoration: none;
-    margin: 15px 0;
-    transition: color 0.3s ease;
+.about-intro {
+    padding-top: clamp(56px, 6vw, 88px);
 }
 
-.nav-overlay nav a:hover {
-    color: #ffb766;
+.about-block {
+    scroll-margin-top: 44px;
+    padding: clamp(44px, 5.5vw, 76px) var(--gutter) clamp(72px, 8vw, 104px);
 }
 
-.close-btn {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    font-size: 32px;
-    color: white;
-    cursor: pointer;
+.about-block:focus-visible {
+    outline-offset: -6px;
 }
 
-/* Disable scrolling on the main page when nav-overlay is active */
-body.no-scroll {
-    overflow: hidden;
-}
-
-/* Mobile Devices */
-@media (max-width: 767px) {
-    /* Header Adjustments */
-    header {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-    }
-
-    header > nav {
-        display: none;
-    }
-
-    header .momo-sticker {
-        display: none;
-    }
-
-    h1 {
-        font-size: 50px; 
-        margin: 20px auto;
-    }
-
-    .media {
-        order: -1;
-        margin-left: 0px;
-        display: flex;
-        flex-direction: row-reverse;
-    }
-
-    .menu-icon {
-        display: block;
-        transition: transform 0.3s ease;
-        cursor: pointer;
-        margin-right: 0px;
-    }
-
-    .menu-icon:hover {
-        transform: scale(1.1);
-    }
-
-    /* Adjust content-row for mobile */
-    .content-row,
-    .content-row.reverse {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-
-    /* Center text and images */
-    .content-row .text-content,
-    .content-row.reverse .text-content {
-        width: 90%;
-        margin: 5px 0;
-    }
-
-    .content-row .image-content,
-    .content-row.reverse .image-content {
-        width: 100%;
-        margin: 10px 0;
-        display: flex;
-        justify-content: center;
-    }
-
-
-    .content-row .image-content img,
-    .content-row.reverse .image-content img {
-        width: 90%;
-        max-width: 500px;
-        height: auto;
-    }
-
-    .text-content {
-        text-align: center;
-    }
-
-    .text-content-center {
-        margin: 20px 50px;
-    }
-
-    .content-row .text-content {
-        margin-top: 5px;
-    }
-
- 
-    .content-row.reverse .text-content {
-        order: 1;
-    }
-
-    .content-row.reverse .image-content {
-        order: 2;
-    }
-
-   /* Image Row Styles */
-   .image-row {
+.about-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr; 
-    gap: 4%; 
-    margin: 0 auto;
-    padding: 0 4%; 
-    width: 100%;
-    box-sizing: border-box; 
-    margin-bottom: 20px;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: var(--s6) clamp(48px, 7vw, 104px);
 }
 
-.image-container {
-    width: 100%; 
-    box-sizing: border-box;
+.about-block h2 {
+    margin-bottom: var(--s3);
+    font-size: clamp(36px, 4.5vw, 56px);
+}
+
+.about-copy p {
+    max-width: 42ch;
+    margin-bottom: var(--s4);
+    font-size: clamp(17px, 1.5vw, 20px);
+    line-height: 1.55;
+}
+
+.about-block .stamp--ink {
+    --text: var(--raw);
+}
+
+.about-block .stamp--ink:hover {
+    --text: var(--ink);
+}
+
+/* Photos: torn photo over one or two torn paper layers */
+.about-photo {
+    width: 94%;
+    margin-inline: auto;
+}
+
+.about-photo .torn-photo {
     position: relative;
 }
 
-.image-container img {
+.about-photo img {
     width: 100%;
-    height: 150px; 
-    object-fit: cover; 
+    height: auto;
+    object-fit: cover;
+}
+
+/* No load-time "settle" here: the scroll reveal below moves the whole stack */
+.about-photo .photo-stack-layer {
+    animation: none;
+}
+
+.about-photo--room {
+    rotate: 2deg;
+}
+
+.about-photo--room img {
+    aspect-ratio: 5 / 4;
+}
+
+.about-photo--room .photo-stack-layer--back {
+    --paper-color: var(--indigo);
+}
+
+.about-photo--room .photo-stack-layer--paper {
+    --paper-color: var(--turmeric);
+}
+
+.about-photo--team {
+    width: 82%;
+    max-width: 480px;
+    rotate: -2.5deg;
+}
+
+.about-photo--team img {
+    aspect-ratio: 1;
+}
+
+.about-photo--team .photo-stack-layer--back {
+    --paper-color: var(--turmeric);
+}
+
+.about-photo--team .photo-stack-layer--paper {
+    --paper-color: var(--chilli);
+}
+
+.about-photo--spread {
+    width: 86%;
+    max-width: 520px;
+    rotate: 2.5deg;
+}
+
+.about-photo--spread img {
+    aspect-ratio: 1;
+}
+
+.about-photo--spread .photo-stack-layer--back {
+    --paper-color: var(--chilli);
+}
+
+/* From our kitchen (chilli): four dish prints, each on its own torn paper,
+   named with a rubber stamp and linked to its place on the menu. */
+.about-dishes {
+    padding: clamp(48px, 6vw, 84px) var(--gutter) clamp(84px, 9vw, 124px);
+}
+
+.about-dishes-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: var(--s3) var(--s5);
+    margin-bottom: clamp(40px, 5vw, 64px);
+}
+
+.about-dishes h2 {
+    font-size: clamp(36px, 4.5vw, 56px);
+    font-weight: 900;
+    font-stretch: 125%;
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+}
+
+.dish-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(28px, 3.5vw, 48px);
+    padding: 0;
+    list-style: none;
+}
+
+.dish-card:nth-child(even) {
+    margin-top: clamp(28px, 4vw, 56px);
+}
+
+.dish-card a {
+    position: relative;
     display: block;
-    border-radius: 10px;
-    border: solid 1px #ffb766; 
+    color: inherit;
+    text-decoration: none;
 }
 
-/* Center the image text overlay */
-.image-text {
+.dish-card-photo {
+    --tilt: -2.5deg;
+    --paper: var(--turmeric);
+    position: relative;
+    isolation: isolate;
+    display: block;
+    rotate: var(--tilt);
+    transition: translate 0.35s var(--ease-out);
+}
+
+.dish-card:nth-child(2) .dish-card-photo { --tilt: 2deg;    --paper: var(--indigo); }
+.dish-card:nth-child(3) .dish-card-photo { --tilt: -1.5deg; --paper: var(--raw); }
+.dish-card:nth-child(4) .dish-card-photo { --tilt: 3deg;    --paper: var(--ink); }
+
+.dish-card-photo::before {
+    content: "";
     position: absolute;
-    bottom: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    color: white;
-    background-color: rgba(0, 0, 0, 0.6);
-    padding: 5px 10px;
-    border-radius: 4px;
-    font-family: 'RobotoCondensed';
-    font-size: 16px;
-    opacity: 0;
-    transition: opacity 0.3s ease;
+    z-index: -1;
+    inset: -5px -8px 6px 5px;
+    background: var(--paper);
+    -webkit-mask: url("/content/lokta/torn-rect-b.png") center / 100% 100% no-repeat;
+    mask: url("/content/lokta/torn-rect-b.png") center / 100% 100% no-repeat;
+    rotate: 5deg;
+    transition: transform 0.35s var(--ease-out);
 }
 
-.image-container:hover .image-text {
-    opacity: 1;
+.dish-card:nth-child(even) .dish-card-photo::before {
+    rotate: -5deg;
 }
+
+.dish-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 6;
+    object-fit: cover;
+    -webkit-mask: url("/content/lokta/torn-rect-c.png") center / 100% 100% no-repeat;
+    mask: url("/content/lokta/torn-rect-c.png") center / 100% 100% no-repeat;
 }
 
+/* Name label: a small turmeric stamp overlapping the bottom of the print */
+.dish-card-name {
+    position: relative;
+    z-index: 2;
+    display: table;
+    margin: -22px auto 0;
+    padding: 8px 14px;
+    background: var(--turmeric);
+    color: var(--ink);
+    border: 3px solid var(--ink);
+    font-size: clamp(13px, 1.2vw, 16px);
+    font-weight: 800;
+    font-stretch: 115%;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    white-space: nowrap;
+    rotate: 1.5deg;
+}
 
+.dish-card:nth-child(even) .dish-card-name {
+    rotate: -2deg;
+}
 
-/* Tablets */
-@media (min-width: 768px) and (max-width: 1100px) {
-    header {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
+.dish-card a:focus-visible {
+    outline: 3px solid var(--turmeric);
+    outline-offset: 8px;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .dish-card a:hover .dish-card-photo {
+        translate: 0 -6px;
     }
 
-    
-    header > nav {
-        display: none;
+    .dish-card a:hover .dish-card-photo::before {
+        transform: translate(5px, 4px) rotate(3deg);
+    }
+}
+
+/* Scroll reveal: same smooth system as the menu. Each photo fades and lifts
+   as one GPU layer; only opacity and translate change. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+    [data-reveal] {
+        transition:
+            opacity 700ms cubic-bezier(0.33, 1, 0.68, 1),
+            translate 900ms cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-   
-    header .momo-sticker {
-        display: none;
+    [data-reveal]:not(.is-settled) {
+        will-change: opacity, translate;
     }
 
-    h1 {
-        font-size: 50px; 
-        margin: 20px auto;
-    }
-
-    
-    .media {
-        order: -1;
-        margin-left: 0px;
-        display: flex;
-        flex-direction: row-reverse;
-    }
-
-    .menu-icon {
-        display: block;
-        transition: transform 0.3s ease;
-        cursor: pointer;
-        margin-right: 0px;
-    }
-
-    .menu-icon:hover {
-        transform: scale(1.1);
-    }
-
-    .text-content {
-        text-align: center;
-    }
-
-    .text-content-center {
-        margin: 20px 50px;
-    }
-
-    .content-row,
-    .content-row.reverse {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-
- 
-    .content-row .text-content,
-    .content-row.reverse .text-content {
-        width: 90%;
-        margin: 20px 0;
-    }
-
-    .content-row .image-content,
-    .content-row.reverse .image-content {
-        width: 100%;
-        margin: 20px 0;
-        display: flex;
-        justify-content: center;
-    }
-
-    
-    .content-row .image-content img,
-    .content-row.reverse .image-content img {
-        width: 90%;
-        max-width: 500px;
-        height: auto;
-    }
-
-    
-    .content-row .text-content {
-        margin-top: 40px;
-    }
-
-    
-    .content-row.reverse .text-content {
-        order: 1;
-    }
-
-    .content-row.reverse .image-content {
-        order: 2;
-    }
-    .image-row {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 4%;
-        margin: 0 auto;
-        padding: 0 4%;
-        width: 100%;
-        box-sizing: border-box;
-        margin-bottom: 4%;
-    }
-
-    .image-container {
-        width: 100%;
-        box-sizing: border-box;
-        position: relative;
-    }
-
-    .image-container img {
-        width: 100%;
-        height: 150px;
-        object-fit: cover;
-        display: block;
-        border-radius: 10px;
-        border: solid 1px #ffb766;
-    }
-
-    .image-text {
-        position: absolute;
-        bottom: 10px;
-        left: 50%;
-        transform: translateX(-50%);
-        color: white;
-        background-color: rgba(0, 0, 0, 0.6);
-        padding: 5px 10px;
-        border-radius: 4px;
-        font-family: 'RobotoCondensed';
-        font-size: 16px;
+    [data-reveal]:not(.is-in-view) {
         opacity: 0;
-        transition: opacity 0.3s ease;
+        translate: 0 36px;
     }
 
-    .image-container:hover .image-text {
-        opacity: 1;
+    .dish-card:nth-child(2) { transition-delay: 80ms; }
+    .dish-card:nth-child(3) { transition-delay: 160ms; }
+    .dish-card:nth-child(4) { transition-delay: 240ms; }
+}
+
+@media (min-width: 768px) {
+    .about-grid--flip {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+
+    .about-grid--flip .about-copy {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .about-grid--flip .about-photo {
+        grid-column: 1;
+        grid-row: 1;
     }
 }
 
-
-@media (min-width: 442px) and (max-width: 1100px) {
-    .image-row {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr); 
-        gap: 20px;
-        width: 100%;
-        padding: 0 10%; 
-        box-sizing: border-box;
+@media (max-width: 767px) {
+    .about-grid {
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    .image-container {
-        width: 100%;
-        aspect-ratio: 1 / 1; 
+    .about-grid {
+        row-gap: var(--s6);
+    }
+
+    .about-photo {
+        width: 90%;
+        max-width: 460px;
+    }
+
+    .about-photo--team,
+    .about-photo--spread {
+        width: 84%;
+    }
+
+    /* Zigzag down the page: each block (title, text, button) alternates
+       left / right; photos lean the other way. */
+    .about-intro h1,
+    .about-block h2,
+    .about-dishes h2 {
         position: relative;
-        overflow: hidden;
-        border-radius: 10px;
-        border: solid 1px #ffb766;
-        transition: transform 0.3s ease;
     }
 
-    .image-container img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover; 
-        border-radius: 10px;
+    .about-intro h1::after,
+    .about-block h2::after,
+    .about-dishes h2::after {
+        content: "";
+        display: block;
+        width: 64px;
+        height: 7px;
+        margin-top: 14px;
+        background: var(--turmeric);
+        -webkit-mask: url("/content/lokta/torn-rect-b.png") center / 100% 100% no-repeat;
+        mask: url("/content/lokta/torn-rect-b.png") center / 100% 100% no-repeat;
+        rotate: -2deg;
+    }
+
+    .sheet--raw .about-block h2::after,
+    .sheet--raw.about-block h2::after {
+        background: var(--chilli);
+    }
+
+    #team .about-copy,
+    .about-dishes h2 {
+        text-align: right;
+    }
+
+    #team .about-copy p {
+        margin-left: auto;
+    }
+
+    #team h2::after,
+    .about-dishes h2::after {
+        margin-left: auto;
+        rotate: 2deg;
+    }
+
+    #who .about-photo,
+    #food .about-photo {
+        margin-right: 0;
+    }
+
+    #team .about-photo {
+        margin-left: 0;
+    }
+
+    .about-dishes-head {
+        flex-direction: column;
+        align-items: stretch;
+        margin-bottom: var(--s5);
+    }
+
+    .about-dishes-head .stamp {
+        align-self: flex-end;
+    }
+
+    .dish-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--s5) 22px;
+        padding-inline: 6px;
+    }
+
+    .dish-card-name {
+        margin-top: -18px;
+        padding: 7px 10px;
     }
 }
 
-
-@media (min-width: 1536px) {
-    .content-row {
-        max-width: 1200px;
-        margin: 20px auto;
-        padding: 0 20px;
+@media (max-width: 380px) {
+    .dish-strip {
+        column-gap: 16px;
     }
 
-    .image-row {
-        max-width: 1200px;
-        margin: 40px auto;
-        padding: 0 40px;
-        display: flex;
-        gap: 30px; /* Adds space between images */
-        justify-content: center;
+    .dish-card-name {
+        padding: 6px 8px;
+        font-size: 11.5px;
+        letter-spacing: 0.02em;
     }
-
 }

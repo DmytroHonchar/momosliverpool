@@ -1,134 +1,292 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- SEO Meta Tags -->
-
-<meta name="keywords" content="Nepalese restaurant Liverpool, momos, traditional Nepalese food, family-owned restaurant, authentic cuisine">
-<meta name="author" content="Momo's Restaurant">
-<meta name="description" content="The only family-owned Nepalese restaurant offering authentic momos and traditional Nepalese dishes. Visit us today!">
-<meta property="og:title" content="Momo's Restaurant | Authentic Nepalese Cuisine in Liverpool">
-<meta property="og:description" content="Discover the flavors of Nepal at Momo's Restaurant, the only family-owned Nepalese restaurant in Liverpool serving authentic momos and traditional dishes.">
-<meta property="og:url" content="https://momoslvp.com/">
-<meta property="og:image" content="https://momoslvp.com/content/pexels-mikhail-nilov-8093598.jpg">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Momo's Restaurant | Authentic Nepalese Cuisine in Liverpool">
-<meta name="twitter:description" content="Experience the best Nepalese food at Momo's Restaurant in Liverpool. Try our famous momos and traditional dishes.">
-<meta name="twitter:image" content="https://momoslvp.com/content/pexels-mikhail-nilov-8093598.jpg">
-<meta name="robots" content="index, follow">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-    <!-- Meta Tags -->
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Momo's Restaurant | Authentic Nepalese Cuisine in Liverpool</title>
-      <!-- Preload Background Image for Overlay -->
-      <link rel="preload" href="/content/pexels-mikhail-nilov-8093598.jpg" as="image">
-      
 
-   <!-- Favicon Setup -->
-   <link rel="icon" href="/content/for_ico.ico" type="image/x-icon">
-   <link rel="shortcut icon" href="/content/for_ico.ico" type="image/x-icon">
-   <link rel="apple-touch-icon" sizes="180x180" href="/content/for_ico.ico">
-   <link rel="icon" type="image/png" sizes="16x16" href="/content/for_ico.ico">
-   <link rel="icon" type="image/png" sizes="32x32" href="/content/for_ico.ico">
-   <link rel="icon" type="image/png" sizes="48x48" href="/content/for_ico.ico">
+    <meta name="keywords" content="Nepalese restaurant Liverpool, momos, traditional Nepalese food, family-owned restaurant, authentic cuisine">
+    <meta name="author" content="Momo's Restaurant">
+    <meta name="description" content="The only family-owned Nepalese restaurant in Liverpool with traditional momos. Order online or come in.">
+    <meta property="og:title" content="Momo's Restaurant | Authentic Nepalese Cuisine in Liverpool">
+    <meta property="og:description" content="The only family-owned Nepalese restaurant in Liverpool with traditional momos. Order online or come in.">
+    <meta property="og:url" content="https://momoslvp.com/">
+    <meta property="og:image" content="https://momoslvp.com/content/lokta/hero-chilli.webp">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Momo's Restaurant | Authentic Nepalese Cuisine in Liverpool">
+    <meta name="twitter:description" content="The only family-owned Nepalese restaurant in Liverpool with traditional momos.">
+    <meta name="twitter:image" content="https://momoslvp.com/content/lokta/hero-chilli.webp">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#b3241b">
 
-    <!-- CSS Link -->
+    <link rel="icon" href="/content/for_ico.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="/content/for_ico.ico">
+    <link rel="preload" href="/fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="home.css">
 </head>
 <body>
-    <!-- Header Section -->
-    <header>
-        <!-- Logo (Hidden on small screens) -->
-        <a href="/delivery" class="hidden-link">
-            <img class="momo-sticker" src="/content/momo_original.png" alt="Momo Dumpling" style="width: 45px;">
-        </a>
+    <a class="skip" href="#main">Skip to content</a>
 
-        <!-- Navigation Links (Hidden on small screens) -->
-        <nav>
-            <a href="/">Home</a>
-            <a href="/about">About</a>
+    <!-- Mobile / tablet menu -->
+    <div class="nav-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" inert>
+        <button class="close-btn" type="button" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false">
+                <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+        </button>
+        <nav aria-label="Main">
+            <a href="/" aria-current="page">Home</a>
             <a href="/menu">Menu</a>
-            <a href="/delivery">Delivery</a>
-            <a href="/contact">Contact</a>
-        </nav>
-
-        <!-- Social Media Icons -->
-        <div class="media">
-            <a href="https://www.facebook.com/momosliverpool/" target="_blank">
-                <img src="/content/facebook-app-symbol.png" alt="Facebook" width="20px">
-            </a>
-            <a href="https://www.instagram.com/momosliverpool/" target="_blank">
-                <img src="/content/instagram.png" alt="Instagram" width="20px">
-            </a>
-        </div>
-
-        <!-- Menu Icon (Visible on small screens) -->
-        <div class="menu-icon">
-            <img src="/content/more.png" alt="More" width="24px">
-        </div>
-    </header>
-
-    <!-- Navigation Overlay (Hidden by default) -->
-    <div class="nav-overlay">
-        <span class="close-btn">×</span>
-        <nav>
-        <a href="/delivery" class="hidden-link">
-            <img class="momo-sticker" src="/content/for_mob.svg" alt="Momo Dumpling" style="width: 45px; margin-right: 15px;" >
-        </a>
-            <a href="/">Home</a>
+            <a href="/#find">Find us</a>
             <a href="/about">About</a>
-            <a href="/menu">Menu</a>
-            <a href="/delivery">Delivery</a>
             <a href="/contact">Contact</a>
+            <a href="/delivery">Order online</a>
         </nav>
+        <p class="overlay-note">72 Lime St · upstairs</p>
     </div>
 
-    <!-- Hero Section -->
-    <div class="hero-section">
-        <div class="hero-background"></div>
-        <div class="hero-overlay"></div>
-        <div class="hero-text">
-            <img src="/content/picsvg_download (2).svg" alt="Restaurant Logo">
-            <!-- <h1>The only family-owed Nepalese restaurant in Liverpool with traditional momos - discover new delicious dishes of Nepal with us!  </h1> -->
-            <p>  The only family-owned Nepalese restaurant in Liverpool with traditional momos – discover delicious Nepalese food with us!  
-            </p>
-            <a href="/menu" class="button">Explore our menu</a>
+    <main id="main">
+        <!-- 1. Crave: the chilli sheet -->
+        <section class="sheet sheet--chilli hero" aria-labelledby="hero-title">
+            <header class="masthead">
+                <a class="brand" href="/delivery" aria-label="Order from Momo's">
+                    <img src="/content/for_mob.svg" alt="" width="42" height="40">
+                </a>
+                <nav class="links" aria-label="Main">
+                    <a href="/" aria-current="page">Home</a>
+                    <a href="/menu">Menu</a>
+                    <a href="/#find">Find us</a>
+                    <a href="/about">About</a>
+                    <a href="/contact">Contact</a>
+                    <a class="stamp stamp--turmeric stamp--sm" href="/delivery">Order online</a>
+                </nav>
+                <div class="social">
+                    <a href="https://www.facebook.com/momosliverpool/" target="_blank" rel="noopener" aria-label="Momo's on Facebook">
+                        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                            <path d="M14 8.5V7c0-.8.5-1 1-1h2V2.5h-2.8C11.2 2.5 10 4.4 10 6.8v1.7H7.5V12H10v9.5h4V12h2.8l.5-3.5z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/momosliverpool/" target="_blank" rel="noopener" aria-label="Momo's on Instagram">
+                        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false" class="ig">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4.2"/>
+                            <circle cx="17.3" cy="6.7" r="1.1" class="dot"/>
+                        </svg>
+                    </a>
+                </div>
+                <button class="menu-icon" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+                    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                        <path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </header>
+
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <h1 id="hero-title">
+                        <img class="hero-mark" src="/content/lokta/wordmark.svg" alt="Momo's" width="760" height="228">
+                        <span class="hero-line">The only family-owned Nepalese restaurant in Liverpool with traditional&nbsp;momos.</span>
+                    </h1>
+                    <div class="stamps">
+                        <a class="stamp stamp--turmeric" href="#order">Order online</a>
+                        <a class="stamp stamp--outline" href="#find">Find the stairs</a>
+                    </div>
+                </div>
+
+                <div class="hero-art">
+                    <div class="layer layer--indigo" aria-hidden="true"></div>
+                    <div class="layer layer--raw" aria-hidden="true"></div>
+                    <figure class="layer window">
+                        <img src="/content/lokta/hero-chilli.webp"
+                             srcset="/content/lokta/hero-chilli-sm.webp 600w, /content/lokta/hero-chilli.webp 900w"
+                             sizes="(max-width: 767px) 88vw, 40vw"
+                             alt="Chilli momos tossed with peppers and herbs on a white plate" width="900" height="1080">
+                    </figure>
+                    <svg class="steam" viewBox="0 0 300 260" aria-hidden="true" focusable="false">
+                        <path d="M80 250c-30-40 30-70 0-110s30-70 0-120"/>
+                        <path d="M150 250c-30-40 30-70 0-110s30-70 0-120"/>
+                        <path d="M220 250c-30-40 30-70 0-110s30-70 0-120"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="hero-info">
+                <div class="hero-info-hours">
+                    <p class="hero-info-title" data-today-hours>Open daily from 1 pm</p>
+                    <p class="hero-info-status" data-open-status hidden></p>
+                    <svg class="hero-info-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+                        <circle cx="12" cy="12" r="8.5"/>
+                        <path d="M12 7.5V12l3 1.75"/>
+                    </svg>
+                </div>
+                <a class="hero-info-link hero-info-link--directions" href="#find">
+                    <span class="hero-info-title">Upstairs at 72 Lime St</span>
+                    <span class="hero-info-detail">Come in through Liverpool Brewing Co.</span>
+                    <svg class="hero-info-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+                        <path d="M3.5 18.5v-4h6V10H15V5.5h5.5v13z"/>
+                    </svg>
+                </a>
+                <a class="hero-info-link" href="#dishes">
+                    <span class="hero-info-title">What to try first</span>
+                    <span class="hero-info-detail">Jhol momos, pani puri and Nepali chiya.</span>
+                    <svg class="hero-info-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+                        <path d="M12 7c-2-1.9-5-2.45-9-1.65V18c4-.8 7-.25 9 1.65 2-1.9 5-2.45 9-1.65V5.35c-4-.8-7-.25-9 1.65Zm0 0v12.65M6.25 9.25h2.5m-2.5 3.5h2.5M15 10l1.5-1v5.5m-1.5 0h3"/>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. Choose: the turmeric sheet -->
+        <section class="sheet sheet--turmeric dishes" id="dishes" aria-labelledby="dishes-title">
+            <div class="dishes-head">
+                <h2 id="dishes-title">Start here.</h2>
+                <p>Ten kinds of momo on the menu, plus Nepali street snacks and chiya.</p>
+            </div>
+
+            <div class="picker">
+                <div class="picker-stage" id="dish-panel" role="tabpanel" aria-live="polite">
+                    <div class="photo-stack"><span class="photo-stack-layer photo-stack-layer--back" aria-hidden="true"></span><span class="photo-stack-layer photo-stack-layer--paper" aria-hidden="true"></span>
+                    <figure class="picker-photo">
+                        <img src="/content/lokta/dish-jhol.webp" alt="Jhol momos in a bowl of spiced soup" width="800" height="960" data-dish-img>
+                    </figure>
+                    </div>
+                    <p class="price-stamp price-stamp--ink"><span data-dish-short>Jhol</span><b data-dish-price>£6</b></p>
+                    <div class="picker-caption">
+                        <p class="deva" lang="ne" data-dish-deva>झोल मोमो</p>
+                        <p data-dish-line>Momos in a warm, spiced soup.</p>
+                    </div>
+                </div>
+
+                <div class="picker-list">
+                    <div class="picker-tabs" role="tablist" aria-label="Dishes">
+                    <button type="button" role="tab" aria-selected="true" aria-controls="dish-panel"
+                        data-img="/content/lokta/dish-jhol.webp" data-alt="Jhol momos in a bowl of spiced soup"
+                        data-deva="झोल मोमो" data-short="Jhol" data-price="£6"
+                        data-line="Momos in a warm, spiced soup.">
+                        <span class="pl-name">Jhol momos</span><span class="pl-price">£6.00</span>
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="dish-panel" tabindex="-1"
+                        data-img="/content/lokta/dish-chilli.webp" data-alt="Chilli momos tossed with peppers and onion"
+                        data-deva="चिली मोमो" data-short="Chilli" data-price="£6"
+                        data-line="Tossed in chilli sauce with peppers and onion.">
+                        <span class="pl-name">Chilli momos</span><span class="pl-price">£6.00</span>
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="dish-panel" tabindex="-1"
+                        data-img="/content/lokta/dish-panipuri.webp" data-alt="Pani puri with green pani and filling"
+                        data-deva="पानीपुरी" data-short="Pani puri" data-price="£7.50"
+                        data-line="Crisp puri shells, filling and spiced pani on the side.">
+                        <span class="pl-name">Pani puri</span><span class="pl-price">£7.50</span>
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" aria-controls="dish-panel" tabindex="-1"
+                        data-img="/content/lokta/dish-chiya.webp" data-alt="A glass of Nepali chiya at Momo's"
+                        data-deva="नेपाली चिया" data-short="Chiya" data-price="£3"
+                        data-line="Nepali milk tea, served in a glass.">
+                        <span class="pl-name">Nepali chiya</span><span class="pl-price">£3.00</span>
+                    </button>
+                    </div>
+                    <a class="stamp stamp--ink" href="/menu">See the full menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Find: the indigo sheet -->
+        <section class="sheet sheet--indigo find" id="find" aria-labelledby="find-title">
+            <h2 id="find-title" class="find-title">Find the stairs.</h2>
+            <div class="find-photo photo-stack">
+                <span class="photo-stack-layer photo-stack-layer--back" aria-hidden="true"></span><span class="photo-stack-layer photo-stack-layer--paper" aria-hidden="true"></span>
+                <figure class="torn-photo">
+                    <img src="/content/lokta/storefront.webp" alt="72 Lime Street: red MOMO'S banners above the green Liverpool Brewing Co sign, with a sign saying Momo's is upstairs, entrance through the bar" width="900" height="1200" loading="lazy">
+                </figure>
+                <p class="price-stamp price-stamp--turmeric price-stamp--wide"><span>Momo's is</span><b>upstairs</b></p>
+            </div>
+
+            <div class="find-copy">
+                <ol class="steps">
+                    <li><p><b>72 Lime St, L1 1JN.</b> Look for the red MOMO'S banners above the green Liverpool Brewing Co sign.</p></li>
+                    <li><p><b>Go in through the bar.</b></p></li>
+                    <li><p><b>Take the stairs up.</b> We are on the first floor.</p></li>
+                </ol>
+                <div class="stamps">
+                    <a class="stamp stamp--turmeric" href="https://www.google.com/maps/search/?api=1&amp;query=Momo%27s+Restaurant%2C+Liverpool" target="_blank" rel="noopener">Open in Maps</a>
+                    <a class="stamp stamp--outline" href="tel:+447453955483">Call 07453 955 483</a>
+                </div>
+                <dl class="hours-list">
+                    <div><dt>Monday</dt><dd>1–9:30 pm</dd></div>
+                    <div><dt>Tuesday – Saturday</dt><dd>1–10 pm</dd></div>
+                    <div><dt>Sunday</dt><dd>1–9 pm</dd></div>
+                </dl>
+            </div>
+            <div class="find-map" id="find-map">
+                <iframe class="find-map-frame" title="Map of Momo’s Restaurant, Liverpool" src="https://www.google.com/maps?output=embed&amp;q=Momo%27s+Restaurant%2C+Liverpool" loading="lazy" width="1040" height="300"></iframe>
+            </div>
+        </section>
+
+        <!-- 4. Story: the raw lokta sheet -->
+        <section class="sheet sheet--raw story" aria-labelledby="story-title">
+            <div class="story-photos">
+                <div class="story-a photo-stack">
+                    <span class="photo-stack-layer photo-stack-layer--back" aria-hidden="true"></span>
+                    <span class="photo-stack-layer photo-stack-layer--paper" aria-hidden="true"></span>
+                    <figure class="torn-photo">
+                        <img src="/content/lokta/inside.webp" alt="The dining room at Momo's, with MOMO'S on the windows over Lime Street" width="1000" height="800" loading="lazy">
+                    </figure>
+                </div>
+                <div class="story-b photo-stack">
+                    <span class="photo-stack-layer photo-stack-layer--back" aria-hidden="true"></span>
+                    <span class="photo-stack-layer photo-stack-layer--paper" aria-hidden="true"></span>
+                    <figure class="torn-photo">
+                        <img src="/content/lokta/kitchen.webp" alt="Two of the Momo's team in the kitchen, one in a red Momo's shirt" width="800" height="800" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+            <div class="story-copy">
+                <h2 id="story-title">A family kitchen above Lime&nbsp;Street.</h2>
+                <p>Momo's is family-owned and cooks Nepali food the way it is eaten at home and on the street in Nepal: momos, chaat, sadheko and chiya.</p>
+                <a class="stamp stamp--ink" href="/about">Our story</a>
+            </div>
+        </section>
+
+        <!-- 5. Order: back to chilli -->
+        <section class="sheet sheet--chilli order" id="order" aria-labelledby="order-title">
+            <h2 id="order-title">Hungry now?</h2>
+            <div class="order-row">
+                <a class="order-stamp order-stamp--primary" href="https://www.foodbooking.com/ordering/restaurant/menu?company_uid=db6662df-a039-44a9-860a-6283eafbc9cf&amp;restaurant_uid=7a8565fd-5f6b-4372-a6e3-ddcced168119&amp;facebook=true" target="_blank" rel="noopener">
+                    Order online for pick-up
+                    <svg class="arrow" viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M2 12h40M32 3l10 9-10 9"/></svg>
+                </a>
+                <a class="order-stamp order-stamp--ink" href="https://www.ubereats.com/gb/store/momos/937HhxMDXqOIlWUYHxx0aQ" target="_blank" rel="noopener">
+                    Delivery on Uber&nbsp;Eats
+                    <svg class="arrow" viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M2 12h40M32 3l10 9-10 9"/></svg>
+                </a>
+            </div>
+            <p class="order-call">Or call us on <a href="tel:+447453955483">07453 955 483</a></p>
+        </section>
+    </main>
+
+    <footer class="sheet sheet--ink site-footer">
+        <img class="footer-mark" src="/content/lokta/wordmark.svg" alt="Momo's" width="220" height="66">
+        <div class="footer-cols">
+            <div>
+                <h3>Visit</h3>
+                <p>72 Lime St, Liverpool L1 1JN<br>First floor, through Liverpool Brewing Co</p>
+            </div>
+            <div>
+                <h3>Hours</h3>
+                <p>Mon 1–9:30 pm<br>Tue–Sat 1–10 pm<br>Sun 1–9 pm</p>
+            </div>
+            <div>
+                <h3>Pages</h3>
+                <p class="footer-links"><a href="/" aria-current="page">Home</a> <a href="/menu">Menu</a> <a href="/#find">Find us</a> <a href="/about">About</a> <a href="/contact">Contact</a> <a href="/delivery">Order online</a></p>
+            </div>
+            <div>
+                <h3>Follow</h3>
+                <p class="footer-links"><a href="https://www.instagram.com/momosliverpool/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/momosliverpool/" target="_blank" rel="noopener">Facebook</a></p>
+            </div>
         </div>
-    </div>
-
-    <hr class="hr-line">
-
-    <!-- Location Section -->
-    <div class="location">
-        <h2>Our Location</h2>
-        <p>
-            Find us at
-            <a class="location-link" href="https://maps.google.com/?q=Momo%27s%20Restaurant%2C%20Liverpool" target="_blank" rel="noopener">
-                72 Lime St, Liverpool L1 1JN
-            </a>
-            or check the map for directions:
-        </p>
-        <iframe
-            src="https://www.google.com/maps?q=Momo%27s%20Restaurant%2C%20Liverpool&output=embed"
-            width="600"
-            height="450"
-            style="border:0;"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; Momo's Restaurant, Liverpool | All rights reserved.</p>
+        <p class="footer-small">&copy; Momo's Restaurant, Liverpool. All rights reserved.</p>
     </footer>
-    <script async src="https://cse.google.com/cse.js?cx=93602a2fcd9b14af3">
-    </script>
-    <div class="gcse-search"></div>
-    <!-- External JavaScript File -->
+
     <script src="/src/script.js"></script>
 </body>
 </html>
