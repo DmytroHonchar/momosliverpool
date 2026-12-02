@@ -64,14 +64,40 @@
     margin-top: clamp(32px, 4vw, 48px);
 }
 
-/* A ticket: raw paper with zigzag torn ends. The paper and its mask live on
-   ::before so the focus ring is never clipped by the mask. */
+/* A ticket: raw paper with zigzag torn ends. The paper and its outline live on
+   ::before so the focus ring is never clipped. */
 .ticket {
     --sheet: var(--raw);
     --fibre-tint: color-mix(in srgb, color-mix(in srgb, var(--raw) 98%, white) 63%, transparent);
     --paper-texture: linear-gradient(var(--fibre-tint), var(--fibre-tint)), var(--paper-fibre);
     --tooth: 9px;
     --tilt: -1.5deg;
+    --ticket-edge: polygon(
+        0 var(--tooth), 2.083% 0, 4.167% var(--tooth), 6.25% 0,
+        8.333% var(--tooth), 10.417% 0, 12.5% var(--tooth), 14.583% 0,
+        16.667% var(--tooth), 18.75% 0, 20.833% var(--tooth), 22.917% 0,
+        25% var(--tooth), 27.083% 0, 29.167% var(--tooth), 31.25% 0,
+        33.333% var(--tooth), 35.417% 0, 37.5% var(--tooth), 39.583% 0,
+        41.667% var(--tooth), 43.75% 0, 45.833% var(--tooth), 47.917% 0,
+        50% var(--tooth), 52.083% 0, 54.167% var(--tooth), 56.25% 0,
+        58.333% var(--tooth), 60.417% 0, 62.5% var(--tooth), 64.583% 0,
+        66.667% var(--tooth), 68.75% 0, 70.833% var(--tooth), 72.917% 0,
+        75% var(--tooth), 77.083% 0, 79.167% var(--tooth), 81.25% 0,
+        83.333% var(--tooth), 85.417% 0, 87.5% var(--tooth), 89.583% 0,
+        91.667% var(--tooth), 93.75% 0, 95.833% var(--tooth), 97.917% 0,
+        100% var(--tooth), 100% calc(100% - var(--tooth)), 97.917% 100%, 95.833% calc(100% - var(--tooth)),
+        93.75% 100%, 91.667% calc(100% - var(--tooth)), 89.583% 100%, 87.5% calc(100% - var(--tooth)),
+        85.417% 100%, 83.333% calc(100% - var(--tooth)), 81.25% 100%, 79.167% calc(100% - var(--tooth)),
+        77.083% 100%, 75% calc(100% - var(--tooth)), 72.917% 100%, 70.833% calc(100% - var(--tooth)),
+        68.75% 100%, 66.667% calc(100% - var(--tooth)), 64.583% 100%, 62.5% calc(100% - var(--tooth)),
+        60.417% 100%, 58.333% calc(100% - var(--tooth)), 56.25% 100%, 54.167% calc(100% - var(--tooth)),
+        52.083% 100%, 50% calc(100% - var(--tooth)), 47.917% 100%, 45.833% calc(100% - var(--tooth)),
+        43.75% 100%, 41.667% calc(100% - var(--tooth)), 39.583% 100%, 37.5% calc(100% - var(--tooth)),
+        35.417% 100%, 33.333% calc(100% - var(--tooth)), 31.25% 100%, 29.167% calc(100% - var(--tooth)),
+        27.083% 100%, 25% calc(100% - var(--tooth)), 22.917% 100%, 20.833% calc(100% - var(--tooth)),
+        18.75% 100%, 16.667% calc(100% - var(--tooth)), 14.583% 100%, 12.5% calc(100% - var(--tooth)),
+        10.417% 100%, 8.333% calc(100% - var(--tooth)), 6.25% 100%, 4.167% calc(100% - var(--tooth)),
+        2.083% 100%, 0 calc(100% - var(--tooth)));
     position: relative;
     isolation: isolate;
     display: flex;
@@ -93,13 +119,10 @@
     inset: 0;
     z-index: -1;
     background: var(--paper-texture) 0 0 / 512px 512px var(--raw);
-    /* The flat ends of the SVG tiles overlap the body to avoid hairline seams. */
-    --ticket-mask:
-        url("/content/lokta/ticket-edge-top.svg") top / calc(var(--tooth) * 2) calc(var(--tooth) + 1px) repeat-x,
-        linear-gradient(#000 0 0) center / 100% calc(100% - var(--tooth) * 2) no-repeat,
-        url("/content/lokta/ticket-edge-bottom.svg") bottom / calc(var(--tooth) * 2) calc(var(--tooth) + 1px) repeat-x;
-    -webkit-mask: var(--ticket-mask);
-    mask: var(--ticket-mask);
+    /* One vector outline, not tiled mask layers: iPhone Safari drew the tiled
+       strips of a rotated card out of step while scrolling (seams, loose teeth).
+       Teeth are a fixed count per width band, so both ends always close cleanly. */
+    clip-path: var(--ticket-edge);
 }
 
 .ticket:hover {
@@ -428,6 +451,29 @@
    -------------------------------------------------------------------------- */
 
 @media (max-width: 900px) {
+    .ticket {
+        --ticket-edge: polygon(
+        0 var(--tooth), 2.778% 0, 5.556% var(--tooth), 8.333% 0,
+        11.111% var(--tooth), 13.889% 0, 16.667% var(--tooth), 19.444% 0,
+        22.222% var(--tooth), 25% 0, 27.778% var(--tooth), 30.556% 0,
+        33.333% var(--tooth), 36.111% 0, 38.889% var(--tooth), 41.667% 0,
+        44.444% var(--tooth), 47.222% 0, 50% var(--tooth), 52.778% 0,
+        55.556% var(--tooth), 58.333% 0, 61.111% var(--tooth), 63.889% 0,
+        66.667% var(--tooth), 69.444% 0, 72.222% var(--tooth), 75% 0,
+        77.778% var(--tooth), 80.556% 0, 83.333% var(--tooth), 86.111% 0,
+        88.889% var(--tooth), 91.667% 0, 94.444% var(--tooth), 97.222% 0,
+        100% var(--tooth), 100% calc(100% - var(--tooth)), 97.222% 100%, 94.444% calc(100% - var(--tooth)),
+        91.667% 100%, 88.889% calc(100% - var(--tooth)), 86.111% 100%, 83.333% calc(100% - var(--tooth)),
+        80.556% 100%, 77.778% calc(100% - var(--tooth)), 75% 100%, 72.222% calc(100% - var(--tooth)),
+        69.444% 100%, 66.667% calc(100% - var(--tooth)), 63.889% 100%, 61.111% calc(100% - var(--tooth)),
+        58.333% 100%, 55.556% calc(100% - var(--tooth)), 52.778% 100%, 50% calc(100% - var(--tooth)),
+        47.222% 100%, 44.444% calc(100% - var(--tooth)), 41.667% 100%, 38.889% calc(100% - var(--tooth)),
+        36.111% 100%, 33.333% calc(100% - var(--tooth)), 30.556% 100%, 27.778% calc(100% - var(--tooth)),
+        25% 100%, 22.222% calc(100% - var(--tooth)), 19.444% 100%, 16.667% calc(100% - var(--tooth)),
+        13.889% 100%, 11.111% calc(100% - var(--tooth)), 8.333% 100%, 5.556% calc(100% - var(--tooth)),
+        2.778% 100%, 0 calc(100% - var(--tooth)));
+    }
+
     /* The rail scrolls sideways under a fixed bar: swipe the tickets along */
     .rail {
         display: flex;
@@ -479,6 +525,28 @@
     }
 
     .ticket {
+        --ticket-edge: polygon(
+        0 var(--tooth), 2.5% 0, 5% var(--tooth), 7.5% 0,
+        10% var(--tooth), 12.5% 0, 15% var(--tooth), 17.5% 0,
+        20% var(--tooth), 22.5% 0, 25% var(--tooth), 27.5% 0,
+        30% var(--tooth), 32.5% 0, 35% var(--tooth), 37.5% 0,
+        40% var(--tooth), 42.5% 0, 45% var(--tooth), 47.5% 0,
+        50% var(--tooth), 52.5% 0, 55% var(--tooth), 57.5% 0,
+        60% var(--tooth), 62.5% 0, 65% var(--tooth), 67.5% 0,
+        70% var(--tooth), 72.5% 0, 75% var(--tooth), 77.5% 0,
+        80% var(--tooth), 82.5% 0, 85% var(--tooth), 87.5% 0,
+        90% var(--tooth), 92.5% 0, 95% var(--tooth), 97.5% 0,
+        100% var(--tooth), 100% calc(100% - var(--tooth)), 97.5% 100%, 95% calc(100% - var(--tooth)),
+        92.5% 100%, 90% calc(100% - var(--tooth)), 87.5% 100%, 85% calc(100% - var(--tooth)),
+        82.5% 100%, 80% calc(100% - var(--tooth)), 77.5% 100%, 75% calc(100% - var(--tooth)),
+        72.5% 100%, 70% calc(100% - var(--tooth)), 67.5% 100%, 65% calc(100% - var(--tooth)),
+        62.5% 100%, 60% calc(100% - var(--tooth)), 57.5% 100%, 55% calc(100% - var(--tooth)),
+        52.5% 100%, 50% calc(100% - var(--tooth)), 47.5% 100%, 45% calc(100% - var(--tooth)),
+        42.5% 100%, 40% calc(100% - var(--tooth)), 37.5% 100%, 35% calc(100% - var(--tooth)),
+        32.5% 100%, 30% calc(100% - var(--tooth)), 27.5% 100%, 25% calc(100% - var(--tooth)),
+        22.5% 100%, 20% calc(100% - var(--tooth)), 17.5% 100%, 15% calc(100% - var(--tooth)),
+        12.5% 100%, 10% calc(100% - var(--tooth)), 7.5% 100%, 5% calc(100% - var(--tooth)),
+        2.5% 100%, 0 calc(100% - var(--tooth)));
         --tilt: -1deg;
         padding-top: calc(var(--tooth) + 22px);
         padding-bottom: calc(var(--tooth) + 26px);
