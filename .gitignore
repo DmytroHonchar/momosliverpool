@@ -44,6 +44,3 @@ HANDOVER.md
 prototypes/
 .claude/
 public/content/lokta/*.json
-
-# Netlify build copy of src/script.js
-public/src/
