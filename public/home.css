@@ -1601,8 +1601,7 @@ body.no-scroll {
 
     .picker-photo {
         width: 100%;
-        aspect-ratio: 4 / 3;
-        max-height: 210px;
+        aspect-ratio: 1;
         transform: none;
     }
 
