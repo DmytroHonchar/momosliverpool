@@ -945,25 +945,23 @@ main + .sheet::before {
 }
 
 .picker-stage .price-stamp {
-    width: 96px;
-    height: 96px;
-    right: -18px;
+    width: 88px;
+    height: 88px;
+    right: -16px;
     top: 7%;
     transform: rotate(10deg);
 }
 
 .picker-stage .price-stamp b {
-    font-size: 23px;
+    font-size: 21px;
+    font-stretch: 112%;
 }
 
+/* A longer price (£7.50) gets only a slightly larger stamp, same type size */
 .picker-stage .price-stamp.is-long {
-    width: 150px;
-    height: 150px;
-    right: -30px;
-}
-
-.picker-stage .price-stamp.is-long b {
-    font-size: 26px;
+    width: 102px;
+    height: 102px;
+    right: -22px;
 }
 
 .picker-caption {
@@ -1618,9 +1616,20 @@ body.no-scroll {
     .picker-stage .price-stamp {
         right: 8px;
         top: 8px;
-        width: 70px;
-        height: 70px;
+        width: 62px;
+        height: 62px;
         transform: none;
+    }
+
+    /* The dish name is already shown under the photo, so the stamp keeps just the price */
+    .picker-stage .price-stamp span {
+        display: none;
+    }
+
+    .picker-stage .price-stamp.is-long {
+        right: 8px;
+        width: 76px;
+        height: 76px;
     }
 
     .picker-caption {
@@ -1635,17 +1644,7 @@ body.no-scroll {
     }
 
     .picker-stage .price-stamp b {
-        font-size: 18px;
-    }
-
-    .picker-stage .price-stamp.is-long {
-        right: 8px;
-        width: 106px;
-        height: 106px;
-    }
-
-    .picker-stage .price-stamp.is-long b {
-        font-size: 19px;
+        font-size: 16px;
     }
 
     .picker-list [role="tab"] {
