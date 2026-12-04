@@ -1559,6 +1559,13 @@ body.no-scroll {
         padding-bottom: 44px;
     }
 
+    /* Tighter text lines: the desktop value (2.5) leaves big gaps once the lines wrap */
+    .hero-info-hours,
+    .hero-info-link {
+        gap: 2px;
+        line-height: 1.4;
+    }
+
     .hero-info-hours {
         grid-column: 1 / -1;
         padding-bottom: 12px;
