@@ -143,6 +143,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const tabs = Array.from(document.querySelectorAll(".picker-list [role='tab']"));
     if (tabs.length) {
         const img = document.querySelector("[data-dish-img]");
+        const stamp = document.querySelector(".picker-stage .price-stamp");
         const mobilePicker = window.matchMedia("(max-width: 600px)");
         const fields = {
             deva: document.querySelector("[data-dish-deva]"),
@@ -161,6 +162,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
             img.src = tab.dataset.img;
             img.alt = tab.dataset.alt;
+            // A longer price (£7.50) gets a larger stamp so it stays inside the circle
+            stamp?.classList.toggle("is-long", (tab.dataset.price || "").length > 3);
             Object.keys(fields).forEach((key) => {
                 if (fields[key]) fields[key].textContent = tab.dataset[key];
             });

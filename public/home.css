@@ -945,15 +945,25 @@ main + .sheet::before {
 }
 
 .picker-stage .price-stamp {
-    width: 120px;
-    height: 120px;
-    right: -22px;
+    width: 96px;
+    height: 96px;
+    right: -18px;
     top: 7%;
     transform: rotate(10deg);
 }
 
 .picker-stage .price-stamp b {
-    font-size: 27px;
+    font-size: 23px;
+}
+
+.picker-stage .price-stamp.is-long {
+    width: 150px;
+    height: 150px;
+    right: -30px;
+}
+
+.picker-stage .price-stamp.is-long b {
+    font-size: 26px;
 }
 
 .picker-caption {
@@ -1608,8 +1618,8 @@ body.no-scroll {
     .picker-stage .price-stamp {
         right: 8px;
         top: 8px;
-        width: 84px;
-        height: 84px;
+        width: 70px;
+        height: 70px;
         transform: none;
     }
 
@@ -1625,7 +1635,17 @@ body.no-scroll {
     }
 
     .picker-stage .price-stamp b {
-        font-size: 21px;
+        font-size: 18px;
+    }
+
+    .picker-stage .price-stamp.is-long {
+        right: 8px;
+        width: 106px;
+        height: 106px;
+    }
+
+    .picker-stage .price-stamp.is-long b {
+        font-size: 19px;
     }
 
     .picker-list [role="tab"] {
