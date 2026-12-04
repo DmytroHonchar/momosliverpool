@@ -111,6 +111,23 @@
     font-weight: 500;
 }
 
+.menu-note {
+    margin-top: var(--s2);
+    font-size: clamp(14px, 1.2vw, 16px);
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.menu-category h3 {
+    scroll-margin-top: 44px;
+    margin: var(--s5) 0 var(--s2);
+    font-size: clamp(24px, 2.6vw, 32px);
+    font-weight: 900;
+    font-stretch: 125%;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
 .menu-prices b {
     font-weight: 800;
     font-variant-numeric: tabular-nums;
